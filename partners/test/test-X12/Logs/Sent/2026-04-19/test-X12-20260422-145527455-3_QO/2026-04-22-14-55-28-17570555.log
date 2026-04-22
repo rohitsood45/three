@@ -1,0 +1,15 @@
+[2026-04-22T14:55:28.175+05:30][Info] Arc Version: 26.2.9608.0
+[2026-04-22T14:55:28.177+05:30][Info] System Version: Microsoft Windows 11 Enterprise
+[2026-04-22T14:55:28.177+05:30][Info] VM Version: 4.0.30319.42000
+[2026-04-22T14:55:28.175+05:30][Info] Instance Id: DESKTOP-5S0MRA4.8X09EFZB.41604.1215866701, Workspace Id: test, Connector Id: test-X12, Connector Type: X12.
+[2026-04-22T14:55:28.175+05:30][Info] Translate from 856.x12 to 856.xml.
+[2026-04-22T14:55:28.177+05:30][Info] Parsing file 856.x12
+[2026-04-22T14:55:28.177+05:30][Info] Done parsing file.
+[2026-04-22T14:55:28.178+05:30][Info] Generating file 856.xml
+[2026-04-22T14:55:28.178+05:30][Info] Try find schema file 004010: 856.
+[2026-04-22T14:55:28.183+05:30][Info] Translate finished.
+[2026-04-22T14:55:28.183+05:30][Info] Done generating file.
+[2026-04-22T14:55:28.187+05:30][Warning] Unable to find any document can continue process this message: Standard: X12, Direction: Incoming, Version: 00401, Document Type: 856.
+[2026-04-22T14:55:28.187+05:30][Warning] Incomplete Partner/Document flow, change message status to warning.
+[2026-04-22T14:55:28.189+05:30][Info] Message test-X12-20260422-145527455-3_QO is finalized. Name: 856_000000004.xml, Type: Output, Status: Warning, Message: Incomplete Partner/Document flow, change message status to warning., Processing Time: 14ms.
+[2026-04-22T14:55:28.197+05:30][Info] Message test-X12-20260422-145527455-3_QO is finalized. Name: 856.x12, Type: Input, Status: Success, Message: , Processing Time: 22ms.

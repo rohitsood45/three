@@ -1,0 +1,15 @@
+[2026-04-22T14:55:28.148+05:30][Info] Arc Version: 26.2.9608.0
+[2026-04-22T14:55:28.149+05:30][Info] System Version: Microsoft Windows 11 Enterprise
+[2026-04-22T14:55:28.149+05:30][Info] VM Version: 4.0.30319.42000
+[2026-04-22T14:55:28.148+05:30][Info] Instance Id: DESKTOP-5S0MRA4.8X09EFZB.41604.1215866701, Workspace Id: test, Connector Id: test-X12, Connector Type: X12.
+[2026-04-22T14:55:28.148+05:30][Info] Translate from 855.xml to 855.x12.
+[2026-04-22T14:55:28.149+05:30][Info] Parsing file 855.xml
+[2026-04-22T14:55:28.157+05:30][Info] Done parsing file.
+[2026-04-22T14:55:28.157+05:30][Info] Generating file 855.x12
+[2026-04-22T14:55:28.158+05:30][Info] Warning: Value for field ITD09 has length (11) outside of range [8,8]. (warnCode: 11, segmentNumber: 10, segmentTag: ITD, technicalErrorCode: 000, segmentErrorCode: 8, elementErrorCode: 5, elementPosition: 9)
+[2026-04-22T14:55:28.158+05:30][Info] Warning: Value for field N902 has length (50) outside of range [1,30]. (warnCode: 11, segmentNumber: 16, segmentTag: N9, technicalErrorCode: 000, segmentErrorCode: 8, elementErrorCode: 5, elementPosition: 2)
+[2026-04-22T14:55:28.159+05:30][Info] Translate finished.
+[2026-04-22T14:55:28.159+05:30][Info] Done generating file.
+[2026-04-22T14:55:28.165+05:30][Info] 855_000000003.x12 is routed to test-AS2.
+[2026-04-22T14:55:28.165+05:30][Info] Message test-X12-20260422-145527453-JIzy is finalized. Name: 855_000000003.x12, Type: Output, Status: Success, Message: , Processing Time: 17ms.
+[2026-04-22T14:55:28.173+05:30][Info] Message test-X12-20260422-145527453-JIzy is finalized. Name: 855.xml, Type: Input, Status: Success, Message: , Processing Time: 26ms.

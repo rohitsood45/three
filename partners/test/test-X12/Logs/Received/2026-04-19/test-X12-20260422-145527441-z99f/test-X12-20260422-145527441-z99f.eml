@@ -1,0 +1,9 @@
+Message-Id: test-X12-20260422-145527441-z99f
+Filename: 810_000000001.x12
+X-Powered-By: Arc
+X12-TransactionCode: 810
+EDI-Outgoing-TX-Type: 810
+EDI-Outgoing-TX-Version: 00401
+Processed: by test:test-X12; Success; 2026-04-22T14:55:28.061+05:30
+
+ISA*00*          *00*          *ZZ*               *ZZ*               *260422*1455*U*00401*000000001*0*T*:~GS*IN*  *  *20260422*1455*1*T*004010~ST*810*0001~BIG*20251118*INV20251118001*20251113*ORD20251113001~REF*IA*IA001~N1*BT*Buyer Company*92*XXXXXXXXX~N2*Attn - Procurement Dept~N3*XXX Buyer Address~N4*City*ST*XXXXX*US~PER*IC*Procurement Team*TE*5551234567*EM*procurement@example.com*FX*5551234568~N1*ST*Ship To Location*92*XXXXXXXXX~N2*Attn - Warehouse~N3*XXX Ship To Address~N4*City*ST*XXXXX*US~PER*IC*Warehouse Manager*TE*5559876543*EM*warehouse@example.com*FX*5559876544~N1*VN*Vendor Company*92*VENDOR123~N2*Attn - Sales Dept~N3*XXX Vendor Address~N4*City*ST*XXXXX*US~PER*IC*Vendor Rep*TE*5554567890*EM*vendor@example.com*FX*5554567891~ITD*01*1*3******Net 30 Days~DTM*002*20251113~N9*L1*General Notes - Please use eco-friendly packaging.~IT1*001*10*EA*15.99**VN*VEND001*SK*SKU001*UK*UNIT*UP*159.90~PID*F****Dog Food - Chicken & Rice 20lb Bag~IT1*002*5*EA*29.99**VN*VEND002*SK*SKU002*UK*UNIT*UP*149.95~PID*F****Cat Litter - Unscented 25lb~IT1*003*20*EA*5.50**VN*VEND003*SK*SKU003*UK*UNIT*UP*110.00~PID*F****Dog Treats - Peanut Butter 12oz~IT1*004*15*EA*12.00**VN*VEND004*SK*SKU004*UK*UNIT*UP*180.00~PID*F****Cat Toy - Feather Wand~IT1*005*8*EA*39.99**VN*VEND005*SK*SKU005*UK*UNIT*UP*319.92~PID*F****Dog Bed - Orthopedic Large~TDS*919.77~CAD***UPS*123456789~SE*34*0001~GE*1*1~IEA*1*000000001~

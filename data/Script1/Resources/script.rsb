@@ -1,0 +1,6 @@
+<arc:set attr="in.file" value="[filepath]" />
+<arc:call op="fileRead" in="in" out="out" >
+<arc:set attr="output.data" value="[out.file:data]" />
+</arc:call>
+ 
+<arc:push item="output" />

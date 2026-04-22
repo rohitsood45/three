@@ -1,0 +1,15 @@
+Message-Id: test-X12-20260422-145527447-RsF2
+Filename: 850_000000002.xml
+X-Powered-By: Arc
+X12-TransactionCode: 850
+EDI-Incoming-TX-Type: 850
+EDI-Incoming-TX-Version: 00401
+Processed: by test:test-X12; Success; 2026-04-22T14:55:28.085+05:30
+Processed: by X12-00401-850:X12-00401-850-SQLServer; Failed; 2026-04-22T14:55:28.618+05:30
+Processed-Status-Description: @Attribute/Function doesn't support for FindNodes.Stack Trace:	at DOM Search	at Node: /Items/trace_xe_action_map	at Loop: /Interchange. Runtime XPath: /[1]/
+Processed: by X12-00401-850:X12-00401-850-SQLServer; Failed; 2026-04-22T15:55:32.083+05:30
+Processed-Status-Description: Document contains unbalanced elements.Stack Trace:	at DOM Search	at Node: /Items
+Processed: by X12-00401-850:X12-00401-850-SQLServer; Failed; 2026-04-22T16:55:32.753+05:30
+Processed-Status-Description: DOM tree unavailable: no XML markup was found in input text.Stack Trace:	at DOM Search	at Node: /Items
+
+<?xml version="1.0" encoding="UTF-8"?>

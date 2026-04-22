@@ -1,0 +1,631 @@
+Message-Id: test-X12-20260422-145527450-ZAx6
+Filename: 850.xml
+X-Powered-By: Arc
+Processed: by test:test-X12; Success; 2026-04-22T14:55:28.128+05:30
+
+<TransactionSet>
+<TX-00401-850 type="TransactionSet">
+<Meta>
+<!--Transaction Set Identifier Code-->
+<ST01><!--Purchase Order-->850</ST01>
+<!--Transaction Set Control Number-->
+<ST02>0001</ST02>
+</Meta>
+<!--Beginning Segment for Purchase Order-->
+<BEG type="Segment">
+<!--Transaction Set Purpose Code-->
+<BEG01><!--Original-->00</BEG01>
+<!--Purchase Order Type Code-->
+<BEG02><!--Stand-alone Order-->SA</BEG02>
+<!--Purchase Order Number-->
+<BEG03>ORD20251113001</BEG03>
+<!--Release Number-->
+<BEG04/>
+<!--Date-->
+<BEG05>20251113</BEG05>
+</BEG>
+<!--Reference Identification-->
+<REF type="Segment">
+<!--Reference Identification Qualifier-->
+<REF01><!--Internal Vendor Number-->IA</REF01>
+<!--Reference Identification-->
+<REF02>IA001</REF02>
+</REF>
+<!--Reference Identification-->
+<REF type="Segment">
+<!--Reference Identification Qualifier-->
+<REF01><!--Third Party Reference Number-->GK</REF01>
+<!--Reference Identification-->
+<REF02/>
+<!--Description-->
+<REF03>UPSAcc</REF03>
+</REF>
+<!--Administrative Communications Contact-->
+<PER type="Segment">
+<!--Contact Function Code-->
+<PER01><!--Buyer Name or Department-->BD</PER01>
+<!--Name-->
+<PER02>Buyer Contact</PER02>
+<!--Communication Number Qualifier-->
+<PER03><!--Telephone-->TE</PER03>
+<!--Communication Number-->
+<PER04>5551234567</PER04>
+<!--Communication Number Qualifier-->
+<PER05><!--Electronic Mail-->EM</PER05>
+<!--Communication Number-->
+<PER06>buyer@example.com</PER06>
+<!--Communication Number Qualifier-->
+<PER07><!--Facsimile-->FX</PER07>
+<!--Communication Number-->
+<PER08>5551234568</PER08>
+</PER>
+<!--Administrative Communications Contact-->
+<PER type="Segment">
+<!--Contact Function Code-->
+<PER01><!--Information Contact-->IC</PER01>
+<!--Name-->
+<PER02>Invoice Contact</PER02>
+<!--Communication Number Qualifier-->
+<PER03><!--Telephone-->TE</PER03>
+<!--Communication Number-->
+<PER04>5559876543</PER04>
+<!--Communication Number Qualifier-->
+<PER05><!--Electronic Mail-->EM</PER05>
+<!--Communication Number-->
+<PER06>invoice@example.com</PER06>
+<!--Communication Number Qualifier-->
+<PER07><!--Facsimile-->FX</PER07>
+<!--Communication Number-->
+<PER08>5559876544</PER08>
+</PER>
+<!--F.O.B. Related Instructions-->
+<FOB type="Segment">
+<!--Shipment Method of Payment-->
+<FOB01>CC</FOB01>
+<!--Location Qualifier-->
+<FOB02><!--Destination (Shipping)-->DE</FOB02>
+<!--Description-->
+<FOB03>Delivered Ex Dock</FOB03>
+</FOB>
+<!--Sales Requirements-->
+<CSH type="Segment">
+<!--Sales Requirement Code-->
+<CSH01><!--No Back Order-->N</CSH01>
+</CSH>
+<!--Terms of Sale/Deferred Terms of Sale-->
+<ITD type="Segment">
+<!--Terms Type Code-->
+<ITD01><!--Basic-->01</ITD01>
+<!--Terms Basis Date Code-->
+<ITD02><!--Ship Date-->1</ITD02>
+<!--Terms Discount Percent-->
+<ITD03>3</ITD03>
+<!--Terms Discount Due Date-->
+<ITD04/>
+<!--Terms Discount Days Due-->
+<ITD05/>
+<!--Terms Net Due Date-->
+<ITD06/>
+<!--Terms Net Days-->
+<ITD07/>
+<!--Terms Discount Amount-->
+<ITD08/>
+<!--Terms Deferred Due Date-->
+<ITD09>Net 30 Days</ITD09>
+</ITD>
+<!--Date/Time Reference-->
+<DTM type="Segment">
+<!--Date/Time Qualifier-->
+<DTM01><!--Delivery Requested-->002</DTM01>
+<!--Date-->
+<DTM02>20251120</DTM02>
+</DTM>
+<!--Date/Time Reference-->
+<DTM type="Segment">
+<!--Date/Time Qualifier-->
+<DTM01><!--Ship Not Before-->037</DTM01>
+<!--Date-->
+<DTM02>20251115</DTM02>
+</DTM>
+<!--Date/Time Reference-->
+<DTM type="Segment">
+<!--Date/Time Qualifier-->
+<DTM01><!--Ship No Later-->038</DTM01>
+<!--Date-->
+<DTM02>20251116</DTM02>
+</DTM>
+<!--Date/Time Reference-->
+<DTM type="Segment">
+<!--Date/Time Qualifier-->
+<DTM01><!--Requested Pickup-->118</DTM01>
+<!--Date-->
+<DTM02>20251125</DTM02>
+</DTM>
+<!--Carrier Details (Routing Sequence/Transit Time)-->
+<TD5 type="Segment">
+<!--Routing Sequence Code-->
+<TD501/>
+<!--Identification Code Qualifier-->
+<TD502><!--Standard Carrier Alpha Code (SCAC)-->2</TD502>
+<!--Identification Code-->
+<TD503>UPS</TD503>
+<!--Transportation Method/Type Code-->
+<TD504><!--Air-->A</TD504>
+<!--Routing-->
+<TD505>Chicago, IL</TD505>
+<!--Shipment/Order Status Code-->
+<TD506/>
+<!--Location Qualifier-->
+<TD507/>
+<!--Location Identifier-->
+<TD508/>
+<!--Transit Direction Code-->
+<TD509/>
+<!--Transit Time Direction Qualifier-->
+<TD510/>
+<!--Transit Time-->
+<TD511/>
+<!--Service Level Code-->
+<TD512><!--Three Day Service-->3D</TD512>
+</TD5>
+<N9Loop1 type="Loop">
+<!--Reference Identification-->
+<N9 type="Segment">
+<!--Reference Identification Qualifier-->
+<N901><!--Letters or Notes-->L1</N901>
+<!--Reference Identification-->
+<N902>General Notes - Please use eco-friendly packaging.</N902>
+</N9>
+</N9Loop1>
+<N1Loop1 type="Loop">
+<!--Name-->
+<N1 type="Segment">
+<!--Entity Identifier Code-->
+<N101><!--Bill-to-Party-->BT</N101>
+<!--Name-->
+<N102>Buyer Company</N102>
+<!--Identification Code Qualifier-->
+<N103><!--Assigned by Buyer or Buyer&apos;s Agent-->92</N103>
+<!--Identification Code-->
+<N104>XXXXXXXXX</N104>
+</N1>
+<!--Additional Name Information-->
+<N2 type="Segment">
+<!--Name-->
+<N201>Attn - Procurement Dept</N201>
+</N2>
+<!--Address Information-->
+<N3 type="Segment">
+<!--Address Information-->
+<N301>XXX Buyer Address</N301>
+</N3>
+<!--Geographic Location-->
+<N4 type="Segment">
+<!--City Name-->
+<N401>City</N401>
+<!--State or Province Code-->
+<N402>ST</N402>
+<!--Postal Code-->
+<N403>XXXXX</N403>
+<!--Country Code-->
+<N404>US</N404>
+</N4>
+<!--Administrative Communications Contact-->
+<PER type="Segment">
+<!--Contact Function Code-->
+<PER01><!--Information Contact-->IC</PER01>
+<!--Name-->
+<PER02>Procurement Team</PER02>
+<!--Communication Number Qualifier-->
+<PER03><!--Telephone-->TE</PER03>
+<!--Communication Number-->
+<PER04>5551234567</PER04>
+<!--Communication Number Qualifier-->
+<PER05><!--Electronic Mail-->EM</PER05>
+<!--Communication Number-->
+<PER06>procurement@example.com</PER06>
+<!--Communication Number Qualifier-->
+<PER07><!--Facsimile-->FX</PER07>
+<!--Communication Number-->
+<PER08>5551234568</PER08>
+</PER>
+</N1Loop1>
+<N1Loop1 type="Loop">
+<!--Name-->
+<N1 type="Segment">
+<!--Entity Identifier Code-->
+<N101><!--Ship To-->ST</N101>
+<!--Name-->
+<N102>Ship To Location</N102>
+<!--Identification Code Qualifier-->
+<N103><!--Assigned by Buyer or Buyer&apos;s Agent-->92</N103>
+<!--Identification Code-->
+<N104>XXXXXXXXX</N104>
+</N1>
+<!--Additional Name Information-->
+<N2 type="Segment">
+<!--Name-->
+<N201>Attn - Warehouse</N201>
+</N2>
+<!--Address Information-->
+<N3 type="Segment">
+<!--Address Information-->
+<N301>XXX Ship To Address</N301>
+</N3>
+<!--Geographic Location-->
+<N4 type="Segment">
+<!--City Name-->
+<N401>City</N401>
+<!--State or Province Code-->
+<N402>ST</N402>
+<!--Postal Code-->
+<N403>XXXXX</N403>
+<!--Country Code-->
+<N404>US</N404>
+</N4>
+<!--Administrative Communications Contact-->
+<PER type="Segment">
+<!--Contact Function Code-->
+<PER01><!--Information Contact-->IC</PER01>
+<!--Name-->
+<PER02>Warehouse Manager</PER02>
+<!--Communication Number Qualifier-->
+<PER03><!--Telephone-->TE</PER03>
+<!--Communication Number-->
+<PER04>5559876543</PER04>
+<!--Communication Number Qualifier-->
+<PER05><!--Electronic Mail-->EM</PER05>
+<!--Communication Number-->
+<PER06>warehouse@example.com</PER06>
+<!--Communication Number Qualifier-->
+<PER07><!--Facsimile-->FX</PER07>
+<!--Communication Number-->
+<PER08>5559876544</PER08>
+</PER>
+</N1Loop1>
+<N1Loop1 type="Loop">
+<!--Name-->
+<N1 type="Segment">
+<!--Entity Identifier Code-->
+<N101><!--Vendor-->VN</N101>
+<!--Name-->
+<N102>Vendor Company</N102>
+<!--Identification Code Qualifier-->
+<N103><!--Assigned by Buyer or Buyer&apos;s Agent-->92</N103>
+<!--Identification Code-->
+<N104>VENDOR123</N104>
+</N1>
+<!--Additional Name Information-->
+<N2 type="Segment">
+<!--Name-->
+<N201>Attn - Sales Dept</N201>
+</N2>
+<!--Address Information-->
+<N3 type="Segment">
+<!--Address Information-->
+<N301>XXX Vendor Address</N301>
+</N3>
+<!--Geographic Location-->
+<N4 type="Segment">
+<!--City Name-->
+<N401>City</N401>
+<!--State or Province Code-->
+<N402>ST</N402>
+<!--Postal Code-->
+<N403>XXXXX</N403>
+<!--Country Code-->
+<N404>US</N404>
+</N4>
+<!--Administrative Communications Contact-->
+<PER type="Segment">
+<!--Contact Function Code-->
+<PER01><!--Information Contact-->IC</PER01>
+<!--Name-->
+<PER02>Vendor Rep</PER02>
+<!--Communication Number Qualifier-->
+<PER03><!--Telephone-->TE</PER03>
+<!--Communication Number-->
+<PER04>5554567890</PER04>
+<!--Communication Number Qualifier-->
+<PER05><!--Electronic Mail-->EM</PER05>
+<!--Communication Number-->
+<PER06>vendor@example.com</PER06>
+<!--Communication Number Qualifier-->
+<PER07><!--Facsimile-->FX</PER07>
+<!--Communication Number-->
+<PER08>5554567891</PER08>
+</PER>
+</N1Loop1>
+<PO1Loop1 type="Loop">
+<!--Baseline Item Data-->
+<PO1 type="Segment">
+<!--Assigned Identification-->
+<PO101>001</PO101>
+<!--Quantity Ordered-->
+<PO102>10</PO102>
+<!--Unit or Basis for Measurement Code-->
+<PO103><!--Each-->EA</PO103>
+<!--Unit Price-->
+<PO104>15.99</PO104>
+<!--Basis of Unit Price Code-->
+<PO105/>
+<!--Product/Service ID Qualifier-->
+<PO106><!--Vendor&apos;s (Seller&apos;s) Item Number-->VN</PO106>
+<!--Product/Service ID-->
+<PO107>VEND001</PO107>
+<!--Product/Service ID Qualifier-->
+<PO108><!--Stock Keeping Unit (SKU)-->SK</PO108>
+<!--Product/Service ID-->
+<PO109>SKU001</PO109>
+<!--Product/Service ID Qualifier-->
+<PO110><!--GTIN-14-->UK</PO110>
+<!--Product/Service ID-->
+<PO111>UNIT</PO111>
+<!--Product/Service ID Qualifier-->
+<PO112><!--GTIN-12-->UP</PO112>
+<!--Product/Service ID-->
+<PO113>159.90</PO113>
+</PO1>
+<PIDLoop1 type="Loop">
+<!--Product/Item Description-->
+<PID type="Segment">
+<!--Item Description Type-->
+<PID01>F</PID01>
+<!--Product/Process Characteristic Code-->
+<PID02/>
+<!--Agency Qualifier Code-->
+<PID03/>
+<!--Product Description Code-->
+<PID04/>
+<!--Description-->
+<PID05>Dog Food - Chicken &amp; Rice 20lb Bag</PID05>
+</PID>
+</PIDLoop1>
+<N9Loop2 type="Loop">
+<!--Reference Identification-->
+<N9 type="Segment">
+<!--Reference Identification Qualifier-->
+<N901><!--Letters or Notes-->L1</N901>
+<!--Reference Identification-->
+<N902>Special Handling Required</N902>
+</N9>
+</N9Loop2>
+</PO1Loop1>
+<PO1Loop1 type="Loop">
+<!--Baseline Item Data-->
+<PO1 type="Segment">
+<!--Assigned Identification-->
+<PO101>002</PO101>
+<!--Quantity Ordered-->
+<PO102>5</PO102>
+<!--Unit or Basis for Measurement Code-->
+<PO103><!--Each-->EA</PO103>
+<!--Unit Price-->
+<PO104>29.99</PO104>
+<!--Basis of Unit Price Code-->
+<PO105/>
+<!--Product/Service ID Qualifier-->
+<PO106><!--Vendor&apos;s (Seller&apos;s) Item Number-->VN</PO106>
+<!--Product/Service ID-->
+<PO107>VEND002</PO107>
+<!--Product/Service ID Qualifier-->
+<PO108><!--Stock Keeping Unit (SKU)-->SK</PO108>
+<!--Product/Service ID-->
+<PO109>SKU002</PO109>
+<!--Product/Service ID Qualifier-->
+<PO110><!--GTIN-14-->UK</PO110>
+<!--Product/Service ID-->
+<PO111>UNIT</PO111>
+<!--Product/Service ID Qualifier-->
+<PO112><!--GTIN-12-->UP</PO112>
+<!--Product/Service ID-->
+<PO113>149.95</PO113>
+</PO1>
+<PIDLoop1 type="Loop">
+<!--Product/Item Description-->
+<PID type="Segment">
+<!--Item Description Type-->
+<PID01>F</PID01>
+<!--Product/Process Characteristic Code-->
+<PID02/>
+<!--Agency Qualifier Code-->
+<PID03/>
+<!--Product Description Code-->
+<PID04/>
+<!--Description-->
+<PID05>Cat Litter - Unscented 25lb</PID05>
+</PID>
+</PIDLoop1>
+<N9Loop2 type="Loop">
+<!--Reference Identification-->
+<N9 type="Segment">
+<!--Reference Identification Qualifier-->
+<N901><!--Letters or Notes-->L1</N901>
+<!--Reference Identification-->
+<N902>Heavy Item</N902>
+</N9>
+</N9Loop2>
+</PO1Loop1>
+<PO1Loop1 type="Loop">
+<!--Baseline Item Data-->
+<PO1 type="Segment">
+<!--Assigned Identification-->
+<PO101>003</PO101>
+<!--Quantity Ordered-->
+<PO102>20</PO102>
+<!--Unit or Basis for Measurement Code-->
+<PO103><!--Each-->EA</PO103>
+<!--Unit Price-->
+<PO104>5.50</PO104>
+<!--Basis of Unit Price Code-->
+<PO105/>
+<!--Product/Service ID Qualifier-->
+<PO106><!--Vendor&apos;s (Seller&apos;s) Item Number-->VN</PO106>
+<!--Product/Service ID-->
+<PO107>VEND003</PO107>
+<!--Product/Service ID Qualifier-->
+<PO108><!--Stock Keeping Unit (SKU)-->SK</PO108>
+<!--Product/Service ID-->
+<PO109>SKU003</PO109>
+<!--Product/Service ID Qualifier-->
+<PO110><!--GTIN-14-->UK</PO110>
+<!--Product/Service ID-->
+<PO111>UNIT</PO111>
+<!--Product/Service ID Qualifier-->
+<PO112><!--GTIN-12-->UP</PO112>
+<!--Product/Service ID-->
+<PO113>110.00</PO113>
+</PO1>
+<PIDLoop1 type="Loop">
+<!--Product/Item Description-->
+<PID type="Segment">
+<!--Item Description Type-->
+<PID01>F</PID01>
+<!--Product/Process Characteristic Code-->
+<PID02/>
+<!--Agency Qualifier Code-->
+<PID03/>
+<!--Product Description Code-->
+<PID04/>
+<!--Description-->
+<PID05>Dog Treats - Peanut Butter 12oz</PID05>
+</PID>
+</PIDLoop1>
+<N9Loop2 type="Loop">
+<!--Reference Identification-->
+<N9 type="Segment">
+<!--Reference Identification Qualifier-->
+<N901><!--Letters or Notes-->L1</N901>
+<!--Reference Identification-->
+<N902>Perishable</N902>
+</N9>
+</N9Loop2>
+</PO1Loop1>
+<PO1Loop1 type="Loop">
+<!--Baseline Item Data-->
+<PO1 type="Segment">
+<!--Assigned Identification-->
+<PO101>004</PO101>
+<!--Quantity Ordered-->
+<PO102>15</PO102>
+<!--Unit or Basis for Measurement Code-->
+<PO103><!--Each-->EA</PO103>
+<!--Unit Price-->
+<PO104>12.00</PO104>
+<!--Basis of Unit Price Code-->
+<PO105/>
+<!--Product/Service ID Qualifier-->
+<PO106><!--Vendor&apos;s (Seller&apos;s) Item Number-->VN</PO106>
+<!--Product/Service ID-->
+<PO107>VEND004</PO107>
+<!--Product/Service ID Qualifier-->
+<PO108><!--Stock Keeping Unit (SKU)-->SK</PO108>
+<!--Product/Service ID-->
+<PO109>SKU004</PO109>
+<!--Product/Service ID Qualifier-->
+<PO110><!--GTIN-14-->UK</PO110>
+<!--Product/Service ID-->
+<PO111>UNIT</PO111>
+<!--Product/Service ID Qualifier-->
+<PO112><!--GTIN-12-->UP</PO112>
+<!--Product/Service ID-->
+<PO113>180.00</PO113>
+</PO1>
+<PIDLoop1 type="Loop">
+<!--Product/Item Description-->
+<PID type="Segment">
+<!--Item Description Type-->
+<PID01>F</PID01>
+<!--Product/Process Characteristic Code-->
+<PID02/>
+<!--Agency Qualifier Code-->
+<PID03/>
+<!--Product Description Code-->
+<PID04/>
+<!--Description-->
+<PID05>Cat Toy - Feather Wand</PID05>
+</PID>
+</PIDLoop1>
+<N9Loop2 type="Loop">
+<!--Reference Identification-->
+<N9 type="Segment">
+<!--Reference Identification Qualifier-->
+<N901><!--Letters or Notes-->L1</N901>
+<!--Reference Identification-->
+<N902>Small Package</N902>
+</N9>
+</N9Loop2>
+</PO1Loop1>
+<PO1Loop1 type="Loop">
+<!--Baseline Item Data-->
+<PO1 type="Segment">
+<!--Assigned Identification-->
+<PO101>005</PO101>
+<!--Quantity Ordered-->
+<PO102>8</PO102>
+<!--Unit or Basis for Measurement Code-->
+<PO103><!--Each-->EA</PO103>
+<!--Unit Price-->
+<PO104>39.99</PO104>
+<!--Basis of Unit Price Code-->
+<PO105/>
+<!--Product/Service ID Qualifier-->
+<PO106><!--Vendor&apos;s (Seller&apos;s) Item Number-->VN</PO106>
+<!--Product/Service ID-->
+<PO107>VEND005</PO107>
+<!--Product/Service ID Qualifier-->
+<PO108><!--Stock Keeping Unit (SKU)-->SK</PO108>
+<!--Product/Service ID-->
+<PO109>SKU005</PO109>
+<!--Product/Service ID Qualifier-->
+<PO110><!--GTIN-14-->UK</PO110>
+<!--Product/Service ID-->
+<PO111>UNIT</PO111>
+<!--Product/Service ID Qualifier-->
+<PO112><!--GTIN-12-->UP</PO112>
+<!--Product/Service ID-->
+<PO113>319.92</PO113>
+</PO1>
+<PIDLoop1 type="Loop">
+<!--Product/Item Description-->
+<PID type="Segment">
+<!--Item Description Type-->
+<PID01>F</PID01>
+<!--Product/Process Characteristic Code-->
+<PID02/>
+<!--Agency Qualifier Code-->
+<PID03/>
+<!--Product Description Code-->
+<PID04/>
+<!--Description-->
+<PID05>Dog Bed - Orthopedic Large</PID05>
+</PID>
+</PIDLoop1>
+<N9Loop2 type="Loop">
+<!--Reference Identification-->
+<N9 type="Segment">
+<!--Reference Identification Qualifier-->
+<N901><!--Letters or Notes-->L1</N901>
+<!--Reference Identification-->
+<N902>Fragile</N902>
+</N9>
+</N9Loop2>
+</PO1Loop1>
+<CTTLoop1 type="Loop">
+<!--Transaction Totals-->
+<CTT type="Segment">
+<!--Number of Line Items-->
+<CTT01>5</CTT01>
+<!--Hash Total-->
+<CTT02>919.77</CTT02>
+</CTT>
+<!--Monetary Amount-->
+<AMT type="Segment">
+<!--Amount Qualifier Code-->
+<AMT01><!--Total Transaction Amount-->TT</AMT01>
+<!--Monetary Amount-->
+<AMT02>919.77</AMT02>
+</AMT>
+</CTTLoop1>
+</TX-00401-850>
+</TransactionSet>

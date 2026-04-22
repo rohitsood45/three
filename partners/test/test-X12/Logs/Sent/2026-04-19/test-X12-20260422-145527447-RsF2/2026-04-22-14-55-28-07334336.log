@@ -1,0 +1,16 @@
+[2026-04-22T14:55:28.074+05:30][Info] Arc Version: 26.2.9608.0
+[2026-04-22T14:55:28.075+05:30][Info] System Version: Microsoft Windows 11 Enterprise
+[2026-04-22T14:55:28.075+05:30][Info] VM Version: 4.0.30319.42000
+[2026-04-22T14:55:28.073+05:30][Info] Instance Id: DESKTOP-5S0MRA4.8X09EFZB.41604.1215866701, Workspace Id: test, Connector Id: test-X12, Connector Type: X12.
+[2026-04-22T14:55:28.074+05:30][Info] Translate from 850.x12 to 850.xml.
+[2026-04-22T14:55:28.075+05:30][Info] Parsing file 850.x12
+[2026-04-22T14:55:28.076+05:30][Info] Done parsing file.
+[2026-04-22T14:55:28.076+05:30][Info] Generating file 850.xml
+[2026-04-22T14:55:28.077+05:30][Info] Try find schema file 004010: 850.
+[2026-04-22T14:55:28.082+05:30][Info] Warning: Value for field ITD09 has length (11) outside of range [8,8]. (warnCode: 11, segmentNumber: 11, segmentTag: ITD, technicalErrorCode: 000, segmentErrorCode: 8, elementErrorCode: 5, elementPosition: 9)
+[2026-04-22T14:55:28.082+05:30][Info] Warning: Value for field N902 has length (50) outside of range [1,30]. (warnCode: 11, segmentNumber: 17, segmentTag: N9, technicalErrorCode: 000, segmentErrorCode: 8, elementErrorCode: 5, elementPosition: 2)
+[2026-04-22T14:55:28.084+05:30][Info] Translate finished.
+[2026-04-22T14:55:28.084+05:30][Info] Done generating file.
+[2026-04-22T14:55:28.099+05:30][Info] 850_000000002.xml is routed to X12-00401-850-SQLServer.
+[2026-04-22T14:55:28.099+05:30][Info] Message test-X12-20260422-145527447-RsF2 is finalized. Name: 850_000000002.xml, Type: Output, Status: Success, Message: , Processing Time: 25ms.
+[2026-04-22T14:55:28.102+05:30][Info] Message test-X12-20260422-145527447-RsF2 is finalized. Name: 850.x12, Type: Input, Status: Success, Message: , Processing Time: 29ms.

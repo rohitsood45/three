@@ -1,0 +1,17 @@
+[2026-04-22T14:55:27.999+05:30][Info] Arc Version: 26.2.9608.0
+[2026-04-22T14:55:28.000+05:30][Info] System Version: Microsoft Windows 11 Enterprise
+[2026-04-22T14:55:28.000+05:30][Info] VM Version: 4.0.30319.42000
+[2026-04-22T14:55:27.999+05:30][Info] Instance Id: DESKTOP-5S0MRA4.8X09EFZB.41604.1215866701, Workspace Id: test, Connector Id: test-X12, Connector Type: X12.
+[2026-04-22T14:55:27.999+05:30][Info] Translate from 810.xml to 810.x12.
+[2026-04-22T14:55:28.000+05:30][Info] Parsing file 810.xml
+[2026-04-22T14:55:28.031+05:30][Info] Done parsing file.
+[2026-04-22T14:55:28.031+05:30][Info] Generating file 810.x12
+[2026-04-22T14:55:28.057+05:30][Info] Warning: Value for field ITD09 has length (11) outside of range [8,8]. (warnCode: 11, segmentNumber: 21, segmentTag: ITD, technicalErrorCode: 000, segmentErrorCode: 8, elementErrorCode: 5, elementPosition: 9)
+[2026-04-22T14:55:28.057+05:30][Info] Warning: Value for field N902 has length (50) outside of range [1,30]. (warnCode: 11, segmentNumber: 23, segmentTag: N9, technicalErrorCode: 000, segmentErrorCode: 8, elementErrorCode: 5, elementPosition: 2)
+[2026-04-22T14:55:28.057+05:30][Info] Warning: The segment MSG with tag MSG is required, but was not found.(Error processing segment: IT1) (warnCode: 30, segmentNumber: 24, segmentTag: IT1, technicalErrorCode: 000, segmentErrorCode: 3, elementErrorCode: , elementPosition: 0)
+[2026-04-22T14:55:28.057+05:30][Info] Warning: Value for field CAD04 has length (9) outside of range [2,4]. (warnCode: 11, segmentNumber: 35, segmentTag: CAD, technicalErrorCode: 000, segmentErrorCode: 8, elementErrorCode: 5, elementPosition: 4)
+[2026-04-22T14:55:28.058+05:30][Info] Translate finished.
+[2026-04-22T14:55:28.058+05:30][Info] Done generating file.
+[2026-04-22T14:55:28.067+05:30][Info] 810_000000001.x12 is routed to test-AS2.
+[2026-04-22T14:55:28.068+05:30][Info] Message test-X12-20260422-145527441-z99f is finalized. Name: 810_000000001.x12, Type: Output, Status: Success, Message: , Processing Time: 69ms.
+[2026-04-22T14:55:28.072+05:30][Info] Message test-X12-20260422-145527441-z99f is finalized. Name: 810.xml, Type: Input, Status: Success, Message: , Processing Time: 81ms.

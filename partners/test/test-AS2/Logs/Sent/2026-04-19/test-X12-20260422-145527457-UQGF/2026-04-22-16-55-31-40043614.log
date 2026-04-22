@@ -1,0 +1,39 @@
+[2026-04-22T16:55:31.476+05:30][Info] Arc Version: 26.2.9608.0
+[2026-04-22T16:55:31.477+05:30][Info] System Version: Microsoft Windows 11 Enterprise
+[2026-04-22T16:55:31.477+05:30][Info] VM Version: 4.0.30319.42000
+[2026-04-22T16:55:31.400+05:30][Info] Instance Id: DESKTOP-5S0MRA4.8X09EFZB.33820.1639729173, Workspace Id: test, Connector Id: test-AS2, Connector Type: AS2.
+[2026-04-22T16:55:31.476+05:30][Info] OUTGOING TRANSMISSION TO http://localhost:8001/pub/Receive.rsb
+[2026-04-22T16:55:31.477+05:30][Info] Originator: rohits
+[2026-04-22T16:55:31.477+05:30][Info] Recipient: rohit
+[2026-04-22T16:55:31.477+05:30][Info] Signature: on (sha1)
+[2026-04-22T16:55:31.477+05:30][Info] Encryption: on (AESCBC128)
+[2026-04-22T16:55:31.477+05:30][Info] Compression: off
+[2026-04-22T16:55:31.477+05:30][Info] Filename: 856_000000004.x12
+[2026-04-22T16:55:31.477+05:30][Info] MDN Requested: 
+[2026-04-22T16:55:31.477+05:30][Info] Synchronous
+[2026-04-22T16:55:31.477+05:30][Info] MDN Signature: on
+[2026-04-22T16:55:31.500+05:30][Info] [Connected] [0] OK
+[2026-04-22T16:55:31.500+05:30][Info] [StartTransfer] Direction: Client
+[2026-04-22T16:55:31.500+05:30][Info] [Transfer] Direction: Client BytesTransferred: 3593 PercentDone: 100
+[2026-04-22T16:55:31.500+05:30][Info] [EndTransfer] Direction: Client
+[2026-04-22T16:55:31.548+05:30][Info] [StartTransfer] Direction: Server
+[2026-04-22T16:55:31.548+05:30][Info] [Transfer] Direction: Server BytesTransferred: 616 PercentDone: 100
+[2026-04-22T16:55:31.548+05:30][Info] [EndTransfer] Direction: Server
+[2026-04-22T16:55:31.548+05:30][Info] [Disconnected] [0] OK
+[2026-04-22T16:55:31.548+05:30][Info] Transmission was successful.
+[2026-04-22T16:55:31.548+05:30][Info] ---TIMESTAMP Wed, 22 Apr 2026 16:55:31 +0530 [1776857131548]---
+[2026-04-22T16:55:31.550+05:30][Info] FAILURE: The receipt was unsigned, and a signed receipt was expected.
+[2026-04-22T16:55:31.553+05:30][Error] [SendFile] SendFile Failed:: The receipt was unsigned, and a signed receipt was expected.
+Stack Trace: 
+   at Arc262X.Kbt.Jh()
+   at Arc262X.nnn.N(String )
+Inner Exception: The receipt was unsigned, and a signed receipt was expected.
+Inner Stack Trace: 
+   at Arc262X.Rtw.BK(bw )
+   at Arc262X.Rtw.Bw()
+   at Arc262X.Kbt.Jh()
+Inner Exception: The receipt was unsigned, and a signed receipt was expected.
+Inner Stack Trace: 
+   at Arc262X.Rtw.sd(Boolean , Boolean )
+   at Arc262X.Rtw.BK(bw )
+[2026-04-22T16:55:31.568+05:30][Info] Message test-X12-20260422-145527457-UQGF is finalized. Name: 856_000000004.x12, Type: Input, Status: Error, Message: The receipt was unsigned, and a signed receipt was expected., Processing Time: 168ms.

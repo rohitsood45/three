@@ -1,0 +1,1 @@
+{"name":"Items","foreach":"/Interchange","children":[{"name":"trace_xe_action_map","foreach":"@xmlns","children":[{"name":"package_name","value":{"xpath":"../Meta/ISA05"}},{"name":"trace_column_id","value":{"xpath":"../Meta/ISA03"}},{"name":"xe_action_name"}]}]}

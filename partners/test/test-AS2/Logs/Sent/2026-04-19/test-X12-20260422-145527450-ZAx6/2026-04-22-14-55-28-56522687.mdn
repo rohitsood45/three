@@ -1,0 +1,30 @@
+Cache-Control: private
+Content-Length: 616
+Content-Type: multipart/report; report-type=disposition-notification; boundary="MDNBoundary"
+Server: Microsoft-HTTPAPI/2.0
+AS2-From: rohit
+X-Frame-Options: SAMEORIGIN
+AS2-To: rohits
+AS2-Version: 1.2
+EDIINT-Features: CEM, multiple-attachments
+Subject: Message Disposition Notification
+Content-Description: MIME Message
+Message-ID: <9ed92a5c-0f90-464f-a0e7-c4c60ca619c1@rohits>
+Set-Cookie: ASP.NET_SessionId=p0a0iv3kxdlwwx1pusxcyqvx; path=/; HttpOnly; SameSite=Lax
+Date: Wed, 22 Apr 2026 09:25:28 GMT
+Connection: close
+
+
+--MDNBoundary
+Content-Type: text/plain
+
+The incoming request did not match a configured trading partner profile. [AS2-From: rohits] [AS2-To: rohit (primary profile: rohits)]. Please check to make sure that the AS2 identifiers that have been exchanged are correct. AS2 identifiers are case-sensitive.
+--MDNBoundary
+Content-Type: message/disposition-notification
+
+Original-Recipient: rfc822;rohit
+Final-Recipient: rfc822;rohit
+Original-Message-ID: <test-X12-20260422-145527450-ZAx6@rohits_rohit>
+Disposition: failed/Failure: message-deemed-invalid-due-to-unknown-from-and.or-to-parties
+
+--MDNBoundary--

@@ -1,0 +1,53 @@
+[2026-04-22T15:55:30.736+05:30][Info] Arc Version: 26.2.9608.0
+[2026-04-22T15:55:30.738+05:30][Info] System Version: Microsoft Windows 11 Enterprise
+[2026-04-22T15:55:30.738+05:30][Info] VM Version: 4.0.30319.42000
+[2026-04-22T15:55:30.658+05:30][Info] Instance Id: DESKTOP-5S0MRA4.8X09EFZB.33820.1639729173, Workspace Id: X12-00401-850, Connector Id: X12-00401-850-SQLServer, Connector Type: SQLServerV3.
+[2026-04-22T15:55:30.736+05:30][Info] Provider: System.Data.CData.SQL 25.0.9526.0
+[2026-04-22T15:55:30.738+05:30][Info] ConnectionString: Server=localhost;Port=1433;Database=rohit;AuthScheme=Password;User=rohits;Password=***************;Encrypt=False;UseSSH=False;BatchMode=STANDARD;Domain='';NTLMVersion=1;DNSServer='';AzureTenant='';AzureEnvironment=GLOBAL;OAuthClientId='';OAuthClientSecret='';Scope='';OAuthJWTCert='';OAuthJWTCertType=PEMKEY_BLOB;OAuthJWTCertPassword='';OAuthJWTCertSubject=*;KerberosKDC='';KerberosRealm='';KerberosSPN='';KerberosUser='';KerberosKeytabFile='';KerberosServiceRealm='';KerberosServiceKDC='';KerberosTicketCache='';SSLClientCert='';SSLClientCertType=USER;SSLClientCertPassword='';SSLClientCertSubject=*;SSLServerCert='';SSHAuthMode=Password;SSHClientCert='';SSHClientCertPassword='';SSHClientCertSubject=*;SSHClientCertType=PEMKEY_FILE;SSHServer='';SSHPort=22;SSHUser='';SSHPassword='';SSHServerFingerprint='';FirewallType=NONE;FirewallServer='';FirewallPort=0;FirewallUser='';FirewallPassword='';ProxyAutoDetect=True;ProxyServer='';ProxyPort=80;ProxyAuthScheme=BASIC;ProxyUser='';ProxyPassword='';ProxySSLType=AUTO;ProxyExceptions='';LogModules='';Location='';BrowsableSchemas='';Tables='';Views='';ApplicationIntent=ReadWrite;ApplicationName='';IncludeSystemSchemas=True;IncludeTableTypes=True;MaxRows=-1;MultiSubnetFailover=False;Other="cachemetadatatable=True;cachestatusprovider=;cachemetadatatables=True;PoolMaxSize=100;PoolWaitTime=60;cachemetadataindexes=True;cachemetadataprocedureparameters=True;cdataapp=ArcESB;cachetolerance=;cachemetadatatablecolumns=True;cachemetadataschema=True;UseConnectionPooling=true;PoolIdleTimeout=60;cachestatusconnection=;cachemetadataschemas=True;cachemetadataprocedures=True;cachemetadataindex=True;PoolMinSize=1";QueryPassthrough=True;Timeout=30;InitiateOAuth='';OAuthAccessToken='';OAuthExpiresIn='';OAuthRefreshToken='';OAuthSettingsLocation=c:\programdata\CData\mayrelease\data\~connections\sqlserverv3\sqlserver.oauth;OAuthTokenTimestamp='';OAuthEncryptKey=***************;OAuthRefreshContext='';oemkey=***************;
+[2026-04-22T15:55:31.977+05:30][Info] Start to apply XML transform the message.
+[2026-04-22T15:55:32.031+05:30][Info] XML Streaming: disabled.
+[2026-04-22T15:55:32.044+05:30][Info] Start to execute the mapping.
+[2026-04-22T15:55:32.045+05:30][Info] Data File: 850_000000002.xml
+[2026-04-22T15:55:32.045+05:30][Info] Message Id: test-X12-20260422-145527447-RsF2
+[2026-04-22T15:55:32.045+05:30][Info] Output File: 850_000000002.xml
+[2026-04-22T15:55:32.076+05:30][Info] Transform the message done.
+[2026-04-22T15:55:32.079+05:30][Error] Document contains unbalanced elements.
+Stack Trace:
+	at DOM Search
+	at Node: /Items
+Stack Trace: 
+   at Arc262X.Etu.Config(String , String )
+   at ArcSDK.Service.Config(String instanceId, String configurationString)
+   at Arc262X.ncQ.bK(Message )
+   at Arc262X.ncQ.bI(Message )
+Inner Exception: [XMLTransform] Document contains unbalanced elements.
+Stack Trace:
+	at DOM Search
+	at Node: /Items
+Inner Stack Trace: 
+   at Arc262X.JYw.flH(JKZ )
+   at Arc262X.JKl.ftl(String )
+   at Arc262X.Etu.Config(String , String )
+Inner Exception: Document contains unbalanced elements.
+Stack Trace:
+	at DOM Search
+	at Node: /Items
+Inner Stack Trace: 
+   at Arc262X.JYw.m(JKZ )
+   at Arc262X.JYw.flH(JKZ )
+Inner Exception: Document contains unbalanced elements.
+Inner Stack Trace: 
+   at Arc262X.YJG.ne()
+   at Arc262X.EYt.jQ(RSBContext , Int32 , String )
+   at Arc262X.EYt.N(Int32 , String , String , RSBContext )
+   at RSSBus.XmlOps.DOMSearch.Exec(RSBContext )
+   at Arc262X.YcZ.q(RSBOperation , YOK )
+   at Arc262X.YcZ.j(RSBOperation , YcQ )
+Inner Exception: Document contains unbalanced elements.
+Inner Stack Trace: 
+   at Arc262X.RuV.aR(Boolean )
+   at Arc262X.YJG.ne()
+[2026-04-22T15:55:32.085+05:30][Info] Message test-X12-20260422-145527447-RsF2 is finalized. Name: 850_000000002.xml, Type: Input, Status: Error, Message: Document contains unbalanced elements.
+Stack Trace:
+	at DOM Search
+	at Node: /Items, Processing Time: 1427ms.

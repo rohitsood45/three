@@ -1,0 +1,513 @@
+Message-Id: test-X12-20260422-145527457-UQGF
+Filename: 856.xml
+X-Powered-By: Arc
+Processed: by test:test-X12; Success; 2026-04-22T14:55:28.217+05:30
+
+<TransactionSet>
+<TX-00401-856 type="TransactionSet">
+<Meta>
+<!--Transaction Set Identifier Code-->
+<ST01><!--Ship Notice/Manifest-->856</ST01>
+<!--Transaction Set Control Number-->
+<ST02>0001</ST02>
+</Meta>
+<!--Beginning Segment for Ship Notice-->
+<BSN type="Segment">
+<!--Transaction Set Purpose Code-->
+<BSN01><!--Original-->00</BSN01>
+<!--Shipment Identification-->
+<BSN02>DN20251118001</BSN02>
+<!--Date-->
+<BSN03>20251118</BSN03>
+<!--Time-->
+<BSN04>1400</BSN04>
+<!--Hierarchical Structure Code-->
+<BSN05><!--Shipment, Order, Packaging, Item-->0001</BSN05>
+</BSN>
+<!--Date/Time Reference-->
+<DTM type="Segment">
+<!--Date/Time Qualifier-->
+<DTM01><!--Shipped-->011</DTM01>
+<!--Date-->
+<DTM02>20251118</DTM02>
+<!--Time-->
+<DTM03>1400</DTM03>
+</DTM>
+<!--Date/Time Reference-->
+<DTM type="Segment">
+<!--Date/Time Qualifier-->
+<DTM01><!--Estimated Delivery-->017</DTM01>
+<!--Date-->
+<DTM02>20251120</DTM02>
+</DTM>
+<HLLoop1 type="Loop">
+<!--Hierarchical Level-->
+<HL type="Segment">
+<!--Hierarchical ID Number-->
+<HL01>1</HL01>
+<!--Hierarchical Parent ID Number-->
+<HL02/>
+<!--Hierarchical Level Code-->
+<HL03><!--Shipment-->S</HL03>
+</HL>
+<!--Carrier Details (Routing Sequence/Transit Time)-->
+<TD5 type="Segment">
+<!--Routing Sequence Code-->
+<TD501><!--Origin/Delivery Carrier (Any Mode)-->B</TD501>
+<!--Identification Code Qualifier-->
+<TD502><!--Standard Carrier Alpha Code (SCAC)-->2</TD502>
+<!--Identification Code-->
+<TD503>UPSN</TD503>
+<!--Transportation Method/Type Code-->
+<TD504><!--Motor (Common Carrier)-->M</TD504>
+<!--Routing-->
+<TD505>UPS</TD505>
+</TD5>
+<!--Reference Identification-->
+<REF type="Segment">
+<!--Reference Identification Qualifier-->
+<REF01><!--Bill of Lading Number-->BM</REF01>
+<!--Reference Identification-->
+<REF02>BOL123456789</REF02>
+</REF>
+<!--Reference Identification-->
+<REF type="Segment">
+<!--Reference Identification Qualifier-->
+<REF01><!--Carrier&apos;s Reference Number (PRO/Invoice)-->CN</REF01>
+<!--Reference Identification-->
+<REF02>1Z9999999999999999</REF02>
+</REF>
+<!--Date/Time Reference-->
+<DTM type="Segment">
+<!--Date/Time Qualifier-->
+<DTM01><!--Shipped-->011</DTM01>
+<!--Date-->
+<DTM02>20251118</DTM02>
+</DTM>
+<N1Loop1 type="Loop">
+<!--Name-->
+<N1 type="Segment">
+<!--Entity Identifier Code-->
+<N101><!--Buying Party (Purchaser)-->BY</N101>
+<!--Name-->
+<N102>Buyer Company</N102>
+<!--Identification Code Qualifier-->
+<N103><!--Assigned by Buyer or Buyer&apos;s Agent-->92</N103>
+<!--Identification Code-->
+<N104>XXXXXXXXX</N104>
+</N1>
+</N1Loop1>
+<N1Loop1 type="Loop">
+<!--Name-->
+<N1 type="Segment">
+<!--Entity Identifier Code-->
+<N101><!--Ship To-->ST</N101>
+<!--Name-->
+<N102>Ship To Location</N102>
+<!--Identification Code Qualifier-->
+<N103><!--Assigned by Buyer or Buyer&apos;s Agent-->92</N103>
+<!--Identification Code-->
+<N104>XXXXXXXXX</N104>
+</N1>
+</N1Loop1>
+<N1Loop1 type="Loop">
+<!--Name-->
+<N1 type="Segment">
+<!--Entity Identifier Code-->
+<N101><!--Supplier/Manufacturer-->SU</N101>
+<!--Name-->
+<N102>Vendor Company</N102>
+<!--Identification Code Qualifier-->
+<N103><!--Assigned by Buyer or Buyer&apos;s Agent-->92</N103>
+<!--Identification Code-->
+<N104>VENDOR123</N104>
+</N1>
+</N1Loop1>
+</HLLoop1>
+<HLLoop1 type="Loop">
+<!--Hierarchical Level-->
+<HL type="Segment">
+<!--Hierarchical ID Number-->
+<HL01>2</HL01>
+<!--Hierarchical Parent ID Number-->
+<HL02>1</HL02>
+<!--Hierarchical Level Code-->
+<HL03><!--Shipping Tare-->T</HL03>
+</HL>
+<!--Marks and Numbers-->
+<MAN type="Segment">
+<!--Marks and Numbers Qualifier-->
+<MAN01><!--EAN.UCC Serial Shipping Container Code (SSCC) and Application Identifier-->GM</MAN01>
+<!--Marks and Numbers-->
+<MAN02>000000000000000000</MAN02>
+</MAN>
+</HLLoop1>
+<HLLoop1 type="Loop">
+<!--Hierarchical Level-->
+<HL type="Segment">
+<!--Hierarchical ID Number-->
+<HL01>3</HL01>
+<!--Hierarchical Parent ID Number-->
+<HL02>2</HL02>
+<!--Hierarchical Level Code-->
+<HL03><!--Pack-->P</HL03>
+</HL>
+<!--Marks and Numbers-->
+<MAN type="Segment">
+<!--Marks and Numbers Qualifier-->
+<MAN01><!--EAN.UCC Serial Shipping Container Code (SSCC) and Application Identifier-->GM</MAN01>
+<!--Marks and Numbers-->
+<MAN02>123456789012345678</MAN02>
+</MAN>
+</HLLoop1>
+<HLLoop1 type="Loop">
+<!--Hierarchical Level-->
+<HL type="Segment">
+<!--Hierarchical ID Number-->
+<HL01>4</HL01>
+<!--Hierarchical Parent ID Number-->
+<HL02>3</HL02>
+<!--Hierarchical Level Code-->
+<HL03><!--Item-->I</HL03>
+</HL>
+<!--Item Identification-->
+<LIN type="Segment">
+<!--Assigned Identification-->
+<LIN01>1</LIN01>
+<!--Product/Service ID Qualifier-->
+<LIN02><!--Vendor&apos;s (Seller&apos;s) Part Number-->VP</LIN02>
+<!--Product/Service ID-->
+<LIN03>SKU001</LIN03>
+<!--Product/Service ID Qualifier-->
+<LIN04><!--Vendor&apos;s (Seller&apos;s) Item Number-->VN</LIN04>
+<!--Product/Service ID-->
+<LIN05>VEND001</LIN05>
+<!--Product/Service ID Qualifier-->
+<LIN06><!--GTIN-12-->UP</LIN06>
+<!--Product/Service ID-->
+<LIN07>000000000001</LIN07>
+</LIN>
+<!--Item Detail (Shipment)-->
+<SN1 type="Segment">
+<!--Assigned Identification-->
+<SN101>1</SN101>
+<!--Number of Units Shipped-->
+<SN102>10</SN102>
+<!--Unit or Basis for Measurement Code-->
+<SN103><!--Each-->EA</SN103>
+</SN1>
+<!--Product/Item Description-->
+<PID type="Segment">
+<!--Item Description Type-->
+<PID01>F</PID01>
+<!--Product/Process Characteristic Code-->
+<PID02/>
+<!--Agency Qualifier Code-->
+<PID03/>
+<!--Product Description Code-->
+<PID04/>
+<!--Description-->
+<PID05>Dog Food - Chicken &amp; Rice 20lb Bag</PID05>
+</PID>
+<!--Measurements-->
+<MEA type="Segment">
+<!--Measurement Reference ID Code-->
+<MEA01><!--Physical Dimensions-->PD</MEA01>
+<!--Measurement Qualifier-->
+<MEA02><!--Gross Weight-->G</MEA02>
+<!--Measurement Value-->
+<MEA03>9.07</MEA03>
+<!--Composite Unit of Measure-->
+<MEA04 type="Composite">
+<!--Unit or Basis for Measurement Code-->
+<MEA0401><!--Kilogram-->KG</MEA0401>
+</MEA04>
+</MEA>
+</HLLoop1>
+<HLLoop1 type="Loop">
+<!--Hierarchical Level-->
+<HL type="Segment">
+<!--Hierarchical ID Number-->
+<HL01>5</HL01>
+<!--Hierarchical Parent ID Number-->
+<HL02>3</HL02>
+<!--Hierarchical Level Code-->
+<HL03><!--Item-->I</HL03>
+</HL>
+<!--Item Identification-->
+<LIN type="Segment">
+<!--Assigned Identification-->
+<LIN01>2</LIN01>
+<!--Product/Service ID Qualifier-->
+<LIN02><!--Vendor&apos;s (Seller&apos;s) Part Number-->VP</LIN02>
+<!--Product/Service ID-->
+<LIN03>SKU002</LIN03>
+<!--Product/Service ID Qualifier-->
+<LIN04><!--Vendor&apos;s (Seller&apos;s) Item Number-->VN</LIN04>
+<!--Product/Service ID-->
+<LIN05>VEND002</LIN05>
+<!--Product/Service ID Qualifier-->
+<LIN06><!--GTIN-12-->UP</LIN06>
+<!--Product/Service ID-->
+<LIN07>000000000002</LIN07>
+</LIN>
+<!--Item Detail (Shipment)-->
+<SN1 type="Segment">
+<!--Assigned Identification-->
+<SN101>2</SN101>
+<!--Number of Units Shipped-->
+<SN102>5</SN102>
+<!--Unit or Basis for Measurement Code-->
+<SN103><!--Each-->EA</SN103>
+</SN1>
+<!--Product/Item Description-->
+<PID type="Segment">
+<!--Item Description Type-->
+<PID01>F</PID01>
+<!--Product/Process Characteristic Code-->
+<PID02/>
+<!--Agency Qualifier Code-->
+<PID03/>
+<!--Product Description Code-->
+<PID04/>
+<!--Description-->
+<PID05>Cat Litter - Unscented 25lb</PID05>
+</PID>
+<!--Measurements-->
+<MEA type="Segment">
+<!--Measurement Reference ID Code-->
+<MEA01><!--Physical Dimensions-->PD</MEA01>
+<!--Measurement Qualifier-->
+<MEA02><!--Gross Weight-->G</MEA02>
+<!--Measurement Value-->
+<MEA03>56.70</MEA03>
+<!--Composite Unit of Measure-->
+<MEA04 type="Composite">
+<!--Unit or Basis for Measurement Code-->
+<MEA0401><!--Kilogram-->KG</MEA0401>
+</MEA04>
+</MEA>
+</HLLoop1>
+<HLLoop1 type="Loop">
+<!--Hierarchical Level-->
+<HL type="Segment">
+<!--Hierarchical ID Number-->
+<HL01>6</HL01>
+<!--Hierarchical Parent ID Number-->
+<HL02>2</HL02>
+<!--Hierarchical Level Code-->
+<HL03><!--Pack-->P</HL03>
+</HL>
+<!--Marks and Numbers-->
+<MAN type="Segment">
+<!--Marks and Numbers Qualifier-->
+<MAN01><!--EAN.UCC Serial Shipping Container Code (SSCC) and Application Identifier-->GM</MAN01>
+<!--Marks and Numbers-->
+<MAN02>234567890123456789</MAN02>
+</MAN>
+</HLLoop1>
+<HLLoop1 type="Loop">
+<!--Hierarchical Level-->
+<HL type="Segment">
+<!--Hierarchical ID Number-->
+<HL01>7</HL01>
+<!--Hierarchical Parent ID Number-->
+<HL02>6</HL02>
+<!--Hierarchical Level Code-->
+<HL03><!--Item-->I</HL03>
+</HL>
+<!--Item Identification-->
+<LIN type="Segment">
+<!--Assigned Identification-->
+<LIN01>3</LIN01>
+<!--Product/Service ID Qualifier-->
+<LIN02><!--Vendor&apos;s (Seller&apos;s) Part Number-->VP</LIN02>
+<!--Product/Service ID-->
+<LIN03>SKU003</LIN03>
+<!--Product/Service ID Qualifier-->
+<LIN04><!--Vendor&apos;s (Seller&apos;s) Item Number-->VN</LIN04>
+<!--Product/Service ID-->
+<LIN05>VEND003</LIN05>
+</LIN>
+<!--Item Detail (Shipment)-->
+<SN1 type="Segment">
+<!--Assigned Identification-->
+<SN101>3</SN101>
+<!--Number of Units Shipped-->
+<SN102>20</SN102>
+<!--Unit or Basis for Measurement Code-->
+<SN103><!--Each-->EA</SN103>
+</SN1>
+<!--Product/Item Description-->
+<PID type="Segment">
+<!--Item Description Type-->
+<PID01>F</PID01>
+<!--Product/Process Characteristic Code-->
+<PID02/>
+<!--Agency Qualifier Code-->
+<PID03/>
+<!--Product Description Code-->
+<PID04/>
+<!--Description-->
+<PID05>Dog Treats - Peanut Butter 12oz</PID05>
+</PID>
+<!--Measurements-->
+<MEA type="Segment">
+<!--Measurement Reference ID Code-->
+<MEA01><!--Physical Dimensions-->PD</MEA01>
+<!--Measurement Qualifier-->
+<MEA02><!--Gross Weight-->G</MEA02>
+<!--Measurement Value-->
+<MEA03>0.34</MEA03>
+<!--Composite Unit of Measure-->
+<MEA04 type="Composite">
+<!--Unit or Basis for Measurement Code-->
+<MEA0401><!--Kilogram-->KG</MEA0401>
+</MEA04>
+</MEA>
+</HLLoop1>
+<HLLoop1 type="Loop">
+<!--Hierarchical Level-->
+<HL type="Segment">
+<!--Hierarchical ID Number-->
+<HL01>8</HL01>
+<!--Hierarchical Parent ID Number-->
+<HL02>6</HL02>
+<!--Hierarchical Level Code-->
+<HL03><!--Item-->I</HL03>
+</HL>
+<!--Item Identification-->
+<LIN type="Segment">
+<!--Assigned Identification-->
+<LIN01>4</LIN01>
+<!--Product/Service ID Qualifier-->
+<LIN02><!--Vendor&apos;s (Seller&apos;s) Part Number-->VP</LIN02>
+<!--Product/Service ID-->
+<LIN03>SKU004</LIN03>
+<!--Product/Service ID Qualifier-->
+<LIN04><!--Vendor&apos;s (Seller&apos;s) Item Number-->VN</LIN04>
+<!--Product/Service ID-->
+<LIN05>VEND004</LIN05>
+</LIN>
+<!--Item Detail (Shipment)-->
+<SN1 type="Segment">
+<!--Assigned Identification-->
+<SN101>4</SN101>
+<!--Number of Units Shipped-->
+<SN102>15</SN102>
+<!--Unit or Basis for Measurement Code-->
+<SN103><!--Each-->EA</SN103>
+</SN1>
+<!--Product/Item Description-->
+<PID type="Segment">
+<!--Item Description Type-->
+<PID01>F</PID01>
+<!--Product/Process Characteristic Code-->
+<PID02/>
+<!--Agency Qualifier Code-->
+<PID03/>
+<!--Product Description Code-->
+<PID04/>
+<!--Description-->
+<PID05>Cat Toy - Feather Wand</PID05>
+</PID>
+<!--Measurements-->
+<MEA type="Segment">
+<!--Measurement Reference ID Code-->
+<MEA01><!--Physical Dimensions-->PD</MEA01>
+<!--Measurement Qualifier-->
+<MEA02><!--Gross Weight-->G</MEA02>
+<!--Measurement Value-->
+<MEA03>0.10</MEA03>
+<!--Composite Unit of Measure-->
+<MEA04 type="Composite">
+<!--Unit or Basis for Measurement Code-->
+<MEA0401><!--Kilogram-->KG</MEA0401>
+</MEA04>
+</MEA>
+</HLLoop1>
+<HLLoop1 type="Loop">
+<!--Hierarchical Level-->
+<HL type="Segment">
+<!--Hierarchical ID Number-->
+<HL01>9</HL01>
+<!--Hierarchical Parent ID Number-->
+<HL02>2</HL02>
+<!--Hierarchical Level Code-->
+<HL03><!--Pack-->P</HL03>
+</HL>
+<!--Marks and Numbers-->
+<MAN type="Segment">
+<!--Marks and Numbers Qualifier-->
+<MAN01><!--EAN.UCC Serial Shipping Container Code (SSCC) and Application Identifier-->GM</MAN01>
+<!--Marks and Numbers-->
+<MAN02>345678901234567890</MAN02>
+</MAN>
+</HLLoop1>
+<HLLoop1 type="Loop">
+<!--Hierarchical Level-->
+<HL type="Segment">
+<!--Hierarchical ID Number-->
+<HL01>10</HL01>
+<!--Hierarchical Parent ID Number-->
+<HL02>9</HL02>
+<!--Hierarchical Level Code-->
+<HL03><!--Item-->I</HL03>
+</HL>
+<!--Item Identification-->
+<LIN type="Segment">
+<!--Assigned Identification-->
+<LIN01>5</LIN01>
+<!--Product/Service ID Qualifier-->
+<LIN02><!--Vendor&apos;s (Seller&apos;s) Part Number-->VP</LIN02>
+<!--Product/Service ID-->
+<LIN03>SKU005</LIN03>
+<!--Product/Service ID Qualifier-->
+<LIN04><!--Vendor&apos;s (Seller&apos;s) Item Number-->VN</LIN04>
+<!--Product/Service ID-->
+<LIN05>VEND005</LIN05>
+</LIN>
+<!--Item Detail (Shipment)-->
+<SN1 type="Segment">
+<!--Assigned Identification-->
+<SN101>5</SN101>
+<!--Number of Units Shipped-->
+<SN102>8</SN102>
+<!--Unit or Basis for Measurement Code-->
+<SN103><!--Each-->EA</SN103>
+</SN1>
+<!--Product/Item Description-->
+<PID type="Segment">
+<!--Item Description Type-->
+<PID01>F</PID01>
+<!--Product/Process Characteristic Code-->
+<PID02/>
+<!--Agency Qualifier Code-->
+<PID03/>
+<!--Product Description Code-->
+<PID04/>
+<!--Description-->
+<PID05>Dog Bed - Orthopedic Large</PID05>
+</PID>
+<!--Measurements-->
+<MEA type="Segment">
+<!--Measurement Reference ID Code-->
+<MEA01><!--Physical Dimensions-->PD</MEA01>
+<!--Measurement Qualifier-->
+<MEA02><!--Gross Weight-->G</MEA02>
+<!--Measurement Value-->
+<MEA03>4.38</MEA03>
+<!--Composite Unit of Measure-->
+<MEA04 type="Composite">
+<!--Unit or Basis for Measurement Code-->
+<MEA0401><!--Kilogram-->KG</MEA0401>
+</MEA04>
+</MEA>
+</HLLoop1>
+<!--Transaction Totals-->
+<CTT type="Segment">
+<!--Number of Line Items-->
+<CTT01>5</CTT01>
+</CTT>
+</TX-00401-856>
+</TransactionSet>

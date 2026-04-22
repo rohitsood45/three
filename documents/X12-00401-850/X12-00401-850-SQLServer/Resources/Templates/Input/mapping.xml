@@ -1,0 +1,7 @@
+<Items>
+    <trace_xe_action_map table="`sys`.`trace_xe_action_map`" action="UPSERT">
+        <package_name />
+        <trace_column_id type="smallint" />
+        <xe_action_name />
+    </trace_xe_action_map>
+</Items>
